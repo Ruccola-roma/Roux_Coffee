@@ -7,3 +7,6 @@
 [1,"\u001B[1mpandoc \u001B[22m\n  to: html\n  output-file: Tools.html\n  standalone: true\n  section-divs: true\n  html-math-method: mathjax\n  wrap: none\n  default-image-extension: png\n  toc: true\n  \n\u001B[1mmetadata\u001B[22m\n  document-css: false\n  link-citations: true\n  date-format: long\n  lang: en\n  editor: visual\n  theme:\n    - lux\n    - brand\n    - styles.scss\n  title: Tools\n  subtitle: |\n    All the tools for my coffee and photos\n  title-block-banner: bean.jpg\n  title-block-banner-color: '#FAF7F2'\n  \n"]
 [1,"Output created: docs/Tools.html\n\n\u001B[32mWatching files for changes\u001B[39m\n"]
 [1,"\u001B[32mGET: /Tools.html\u001B[39m\n"]
+[1,"\u001B[1mpandoc \u001B[22m\n  to: html\n  output-file: Tools.html\n  standalone: true\n  section-divs: true\n  html-math-method: mathjax\n  wrap: none\n  default-image-extension: png\n  toc: true\n  \n\u001B[1mmetadata\u001B[22m\n  document-css: false\n  link-citations: true\n  date-format: long\n  lang: en\n  editor: visual\n  theme:\n    - lux\n    - brand\n    - styles.scss\n  title: Tools\n  subtitle: |\n    All the tools for my coffee and photos\n  title-block-banner: bean.jpg\n  title-block-banner-color: '#FAF7F2'\n  \n"]
+[1,"Output created: docs/Tools.html\n\n\u001B[32mWatching files for changes\u001B[39m\n"]
+[1,"\u001B[32mGET: /Tools.html\u001B[39m\n"]

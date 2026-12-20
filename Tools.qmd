@@ -6,7 +6,7 @@ title-block-banner: bean.jpg
 title-block-banner-color: "#FAF7F2"
 ---
 
-Mostly all the tools I obtained in Japan.
+Mostly all my tools are obtained in Japan.
 
 Espresso Machine: [Dedica Duo](https://www.delonghi.com/it-it/p/dedica-duo-macchina-da-caffe-manuale-dedica-duo-ec890.m/EC890.M.html?pid=0132106349)
 

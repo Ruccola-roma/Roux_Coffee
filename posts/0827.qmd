@@ -1,0 +1,8 @@
+---
+title: "0827"
+date: "2026-08-27"
+categories: [Roasting]
+image: "/IMG_1373.JPG"
+---
+
+![](/IMG_1373.JPG){fig-align="center" width="15cm"}

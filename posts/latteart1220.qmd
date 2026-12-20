@@ -1,0 +1,10 @@
+---
+title: "1220"
+date: "2026-12-20"
+categories: [Latte Art]
+image: "/IMG_1342.jpeg"
+---
+
+Got to wiggle a bit !
+
+![](/IMG_1342.jpeg){fig-align="center" width="15cm"}

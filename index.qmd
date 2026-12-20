@@ -1,0 +1,22 @@
+---
+title: "Casa Rôux"
+subtitle: |
+  For my milky dream,  
+  For our better sips.
+title-block-banner: bean.jpg
+title-block-banner-color: "#FAF7F2"
+listing:
+  contents: posts
+  type: grid          # 写真がカード状に並ぶ（list や table も可）
+  grid-columns: 3     # 横3列（2列にして写真を大きく見せるのもおすすめ）
+  sort: "date desc"   # 新しい順
+  categories: true    # Latte Art / Roasting などのタグで絞り込み可能にする
+  fields: [image, date, title, categories]
+---
+
+For my milky dream,\
+For our better sips.
+
+<br>
+
+<br>

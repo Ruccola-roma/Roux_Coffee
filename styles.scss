@@ -1,0 +1,97 @@
+/*-- scss:defaults --*/
+// Google Fontsの読み込み（見出し・本文・ヘッダーすべて共通）
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+JP:wght@400;600&display=swap');
+
+// フォントの指定（すべて Cormorant Garamond に統一）
+$font-family-sans-serif: "Cormorant Garamond", "Noto Serif JP", serif;
+$font-family-base: "Cormorant Garamond", "Noto Serif JP", serif;
+$headings-font-family: "Cormorant Garamond", "Noto Serif JP", serif;
+
+// 全体の背景と文字（エスプレッソ系）
+$body-bg: #231A16;          // 深いエスプレッソブラウン
+$body-color: #EFE6DC;       // 柔らかいミルクオフホワイト
+
+// 見出し・リンク（ピンクのお皿から色を拾う）
+$headings-color: #F5EBE1;   // 見出しは少し明るめに
+$link-color: #D9B0A7;       // くすみピンク
+$link-hover-color: #F2D5CE;
+
+// ナビバー（透明にする前の基準色）
+$navbar-bg: #231A16;
+$navbar-hl: #FAF7F2;
+
+// フッター（背景に合わせる）
+$footer-bg: #231A16;
+
+/*-- scss:rules --*/
+.quarto-grid-item {
+  background-color: #2E2420; // 背景よりほんの少し明るいダークココア
+  border: 1px solid rgba(239, 230, 220, 0.12);
+}
+
+.quarto-grid-item .card-title {
+  color: #F5EBE1;
+}
+
+body {
+  font-size: 1.15rem;
+  line-height: 1.75;
+  letter-spacing: 0.02em;
+}
+
+h1 {
+  letter-spacing: 0.04em;
+}
+
+// タイトル（ROSETTINA HOUSE）を少し広めにして上品に
+.quarto-title .title {
+  letter-spacing: 0.08em;
+  font-weight: 500;
+}
+
+// サブタイトル（For my milky dream...）を斜体にして余韻を出す
+.quarto-title .subtitle {
+  font-family: "Cormorant Garamond", "Noto Serif JP", serif;
+  font-style: italic;
+  font-size: 1.3rem;
+  letter-spacing: 0.03em;
+}
+
+// ナビバーを透明にして、バナー画像の上に重ねる
+header#quarto-header .navbar {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border-bottom: none !important;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+// ナビバーの文字フォント・色・影を統一
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .menu-text {
+  font-family: "Cormorant Garamond", "Noto Serif JP", serif !important;
+  color: #FAF7F2 !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+  letter-spacing: 0.08em;
+}
+
+.navbar .navbar-brand {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.navbar .nav-link {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+// ナビバーと文字が重ならないようにバナーの上余白を広げる
+.quarto-title-banner {
+  padding-top: 6rem;
+  padding-bottom: 4rem;
+}

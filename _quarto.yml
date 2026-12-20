@@ -1,0 +1,23 @@
+website:
+  title: ""
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+      - Tools.qmd
+
+format:
+  html:
+    theme:
+      - lux
+      - brand
+      - styles.scss
+    toc: true
+
+editor: visual
+
+project:
+  type: website
+  output-dir: docs
+  

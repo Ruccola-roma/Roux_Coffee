@@ -1,0 +1,22 @@
+---
+title: "About"
+subtitle: |
+  How do I love my coffee?
+title-block-banner: bean.jpg
+title-block-banner-color: "#FAF7F2"
+image: apple-touch-icon.jpg
+about:
+  template: jolla
+  image-shape: round
+  image-width: 12em
+---
+
+**Rôux**
+
+From Espresso to Drip.
+
+Love for Speciality Coffee, Way to live.
+
+Interested in brewing, coffee tasting, latte art, roasting, and more.
+
+Home Barista & Coffee Geek based in Rome

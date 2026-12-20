@@ -1,0 +1,20 @@
+---
+title: "Tools"
+subtitle: |
+  All the tools for my coffee and photos
+title-block-banner: bean.jpg
+title-block-banner-color: "#FAF7F2"
+---
+
+Espresso Machine: Dedica EC885
+
+Milk Pitcher: AllRound元
+
+Grinder: Porlex (Manual)
+
+Dripper: KONO
+
+Kettle: Wahei Freiz
+
+Latte Bowl & Saucer: ORIGAMI
+

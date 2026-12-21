@@ -1,5 +1,5 @@
 ---
-title: "Tools"
+title: "GEAR"
 subtitle: |
   All the tools for my coffee and photos
 title-block-banner: bean.jpg

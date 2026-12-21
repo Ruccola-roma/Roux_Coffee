@@ -1,5 +1,7 @@
 ---
 title: "Casa Rôux"
+subtitle: |
+  Coffee is a way of life.
 
 title-block-banner: bean.jpg
 title-block-banner-color: "#FAF7F2"

@@ -5,7 +5,7 @@ categories: [Japan, Tokyo]
 image: "/IMG_1446.JPG"
 ---
 
-![](/IMG_8031_Original 2.jpg){fig-align="center" width="15cm"}
+![](/IMG_8031_Original%202.jpg){fig-align="center" width="15cm"}
 
 <br>
 
@@ -15,7 +15,7 @@ Brewed in the Norwegian style (boil the ground coffee in a kettle and then paper
 
 <br>
 
-![](/IMG_8038_Original 2.jpg){fig-align="center" width="15cm"}
+![](/IMG_8038_Original%202.jpg){fig-align="center" width="15cm"}
 
 <br>
 
@@ -29,7 +29,7 @@ before shipping to shop and after, at the counter of cafe.
 
 <br>
 
-![](/IMG_8033_Original 2.jpg){fig-align="center" width="15cm"}
+![](/IMG_8033_Original%202.jpg){fig-align="center" width="15cm"}
 
 <br>
 
@@ -37,7 +37,7 @@ Shibuya branch is more casual one, here Sangubashi Fuglen is for those who love 
 
 <br>
 
-![](/IMG_8040_Original 2.jpg){fig-align="center" width="15cm"}
+![](/IMG_8040_Original%202.jpg){fig-align="center" width="15cm"}
 
 <br>
 

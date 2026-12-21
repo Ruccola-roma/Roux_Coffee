@@ -57,17 +57,18 @@ h1 {
   letter-spacing: 0.03em;
 }
 
-// ナビバーを透明にして、バナー画像の上に重ねる
+// ナビバーを一番上に固定し、エスプレッソブラウンで塗りつぶす（全ページ共通）
+header#quarto-header,
 header#quarto-header .navbar {
-  background: transparent !important;
-  background-color: transparent !important;
-  box-shadow: none !important;
-  border-bottom: none !important;
-  position: absolute;
+  position: fixed !important;
   top: 0;
   left: 0;
   right: 0;
-  z-index: 1000;
+  z-index: 1030;
+  background-color: #231A16 !important;
+  background: #231A16 !important;
+  box-shadow: none !important;
+  border-bottom: 1px solid rgba(239, 230, 220, 0.08) !important; // うっすら境界線（不要なら削除OK）
 }
 
 // ナビバーの文字フォント・色・影を統一
@@ -90,8 +91,13 @@ header#quarto-header .navbar {
   font-weight: 500;
 }
 
-// ナビバーと文字が重ならないようにバナーの上余白を広げる
+// ABOUT・CAFES・記事ページなど、すべてのページでナビバーの高さ分だけ下に下げる
+body {
+  padding-top: 76px !important; // 余白が狭い場合は 85px や 90px に増やしてください
+}
+
+// ホーム画面のバナーの上余白（ナビバーと文字が被らないように調整）
 .quarto-title-banner {
-  padding-top: 6rem;
+  padding-top: 4rem;
   padding-bottom: 4rem;
 }

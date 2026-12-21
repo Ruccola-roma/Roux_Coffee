@@ -6,11 +6,13 @@ title-block-banner: bean.jpg
 title-block-banner-color: "#FAF7F2"
 ---
 
-Mostly all my tools are obtained in Japan.
+Mostly all my tools have been obtained in Japan.
+
+<br>
 
 Espresso Machine: [Dedica Duo](https://www.delonghi.com/it-it/p/dedica-duo-macchina-da-caffe-manuale-dedica-duo-ec890.m/EC890.M.html?pid=0132106349)
 
-Milk Pitcher: [AllRound元](https://cafedekona.jp/products/allround-milk-pitcher)
+Milk Pitcher: [AllRound元一](https://cafedekona.jp/products/allround-milk-pitcher)
 
 Grinder: [Porlex (Manual)](https://www.porlex.co.jp/coffee.html)
 

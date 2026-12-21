@@ -6,6 +6,10 @@ website:
         text: Home
       - about.qmd
       - Tools.qmd
+      - cafes.qmd
+      
+  page-footer:
+    center: "© 2026 Rôux. All rights reserved."
 
 format:
   html:
@@ -14,6 +18,7 @@ format:
       - brand
       - styles.scss
     toc: true
+    
 
 editor: visual
 

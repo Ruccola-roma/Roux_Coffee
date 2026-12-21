@@ -1,5 +1,12 @@
 [
   {
+    "listing": "/cafes.html",
+    "items": [
+      "/cafes/annas.html",
+      "/cafes/Fuglen.html"
+    ]
+  },
+  {
     "listing": "/index.html",
     "items": [
       "/posts/latteart1220.html",

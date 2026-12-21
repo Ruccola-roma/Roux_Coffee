@@ -1,7 +1,7 @@
 ---
-title: "Cafes"
+title: "Cafés"
 subtitle: |
-  Cafes I have been in the world !
+  Cafés I have been in the world !
 title-block-banner: bean.jpg
 title-block-banner-color: "#FAF7F2"
 listing:

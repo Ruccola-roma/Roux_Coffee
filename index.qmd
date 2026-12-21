@@ -1,8 +1,6 @@
 ---
 title: "Casa Rôux"
-subtitle: |
-  For my milky dream,  
-  For our better sips.
+
 title-block-banner: bean.jpg
 title-block-banner-color: "#FAF7F2"
 listing:

@@ -2,6 +2,8 @@
   {
     "listing": "/cafes.html",
     "items": [
+      "/cafes/Laboiteacafe.html",
+      "/cafes/allegra.html",
       "/cafes/annas.html",
       "/cafes/Fuglen.html"
     ]
@@ -11,6 +13,7 @@
     "items": [
       "/posts/crema.html",
       "/posts/latteart1220.html",
+      "/posts/1227.html",
       "/posts/0827.html"
     ]
   }

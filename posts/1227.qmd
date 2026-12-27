@@ -1,0 +1,8 @@
+---
+title: "1115"
+date: "2026-11-15"
+categories: [Latte Art]
+image: "/IMG_9819.jpeg"
+---
+
+![](/IMG_9819.jpeg){fig-align="center" width="15cm"}

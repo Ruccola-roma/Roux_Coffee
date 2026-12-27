@@ -1,5 +1,5 @@
 ---
-title: "ANNA'S Maastricht"
+title: "ANNA'S"
 date: "2026-01-23"
 categories: [Netherlands, Maastricht]
 image: "/IMG_0705_Original.jpg"
